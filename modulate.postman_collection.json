@@ -1,0 +1,110 @@
+{
+  "info": {
+    "name": "Modulate Velma-2 African Languages",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8000/"
+      }
+    },
+    {
+      "name": "Languages",
+      "request": {
+        "method": "GET",
+        "url": "http://localhost:8000/languages"
+      }
+    },
+    {
+      "name": "Transcribe - Swahili (sw)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8000/transcribe",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "language",
+              "value": "sw",
+              "type": "text"
+            },
+            {
+              "key": "audio",
+              "type": "file",
+              "src": "/Users/koushikpanda/Desktop/test-afrecan-language/swahili.mp3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transcribe - Zulu (zu)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8000/transcribe",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "language",
+              "value": "zu",
+              "type": "text"
+            },
+            {
+              "key": "audio",
+              "type": "file",
+              "src": "/Users/koushikpanda/Desktop/test-afrecan-language/zulu.mp3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transcribe - Afrikaans (af)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8000/transcribe",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "language",
+              "value": "af",
+              "type": "text"
+            },
+            {
+              "key": "audio",
+              "type": "file",
+              "src": "/Users/koushikpanda/Desktop/test-afrecan-language/afrikaans-60s.mp3"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Transcribe - Sotho (st)",
+      "request": {
+        "method": "POST",
+        "url": "http://localhost:8000/transcribe",
+        "body": {
+          "mode": "formdata",
+          "formdata": [
+            {
+              "key": "language",
+              "value": "st",
+              "type": "text"
+            },
+            {
+              "key": "audio",
+              "type": "file",
+              "src": "/Users/koushikpanda/Desktop/test-afrecan-language/sotho-60s.mp3"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

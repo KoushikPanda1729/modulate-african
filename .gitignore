@@ -1,0 +1,11 @@
+node_modules/
+uploads/
+.env
+.DS_Store
+*.mp3
+*.wav
+*.m4a
+*.mpeg
+*.mp4
+*.ogg
+*.flac
